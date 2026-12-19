@@ -1,0 +1,29 @@
+
+/* Sakina 2.0 additions */
+.extra-screen{display:none}.extra-screen.active{display:block}
+.extra-hero{background:linear-gradient(145deg,var(--teal),#173f3a);color:#fff;border-radius:22px;padding:22px;margin:8px 0 18px;box-shadow:0 12px 28px #123a3020}
+.extra-hero h1{font-size:27px;margin:0 0 4px}.extra-hero p{margin:0;color:#e0efeb}
+.extra-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:14px 0}
+.extra-card{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:14px;min-width:0}
+.extra-card h3{font-size:16px;margin:0 0 6px}.extra-card p{margin:0;color:var(--muted);font-size:14px}
+.extra-card .big{font-size:25px;font-weight:700;color:var(--teal);display:block}
+.extra-actions{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.extra-actions .btn{flex:1}
+.extra-list{display:grid;gap:8px;margin:12px 0}
+.extra-task{display:flex;align-items:center;gap:10px;padding:12px;background:var(--paper);border:1px solid var(--line);border-radius:13px}
+.extra-task input{width:20px;height:20px;accent-color:var(--teal)}
+.extra-task.done span{text-decoration:line-through;color:var(--muted)}
+.extra-progress{height:9px;background:var(--seafoam);border-radius:99px;overflow:hidden;margin:10px 0}
+.extra-progress i{display:block;height:100%;background:var(--teal);border-radius:99px;transition:width .2s}
+.extra-chip{display:inline-flex;padding:6px 11px;border-radius:99px;background:var(--seafoam);color:var(--teal);font-size:13px;margin:3px}
+.extra-month{font-size:25px;font-weight:700;color:var(--teal)}
+.extra-answer{white-space:pre-wrap;line-height:1.9;background:var(--seafoam);border-radius:14px;padding:14px;margin-top:12px}
+.extra-input{width:100%;min-height:48px;padding:12px;border:1px solid var(--line);border-radius:12px;background:var(--paper);color:var(--ink);font:inherit}
+.extra-quran-tools{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.extra-quran-tools .btn{flex:1;min-width:130px}
+.extra-quran-detail{padding:14px;background:var(--seafoam);border-radius:14px;margin:12px 0;line-height:1.9}
+.extra-quran-detail h3{margin:0 0 8px}
+.extra-nav{font-size:11px!important}
+.extra-nav .nav-emoji{font-size:20px;line-height:1.2}
+.extra-muted{font-size:13px;color:var(--muted)}
+@media(max-width:390px){.extra-grid{gap:7px}.extra-card{padding:11px}.nav button{font-size:10px}.extra-nav{font-size:10px!important}}
