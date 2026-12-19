@@ -3,7 +3,9 @@ const VERSION = 'sakina-v2';
 const CORE = [
   './',
   './index.html',
-  './manifest.webmanifest',\n  './sakina-extra.css',\n  './sakina-extra.js',
+  './manifest.webmanifest',
+  './sakina-extra.css',
+  './sakina-extra.js',
   './icon-192.png',
   './icon-512.png',
   './icon-maskable-512.png',
